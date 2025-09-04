@@ -1,2 +1,3 @@
 Versão 1: Conteúdo inicial do arquivo.
 Versão 2: Adiciona uma segunda linha com informações atualizadas.
+versão 3: Corrigindo erro de digitação adicionado aos detalhes.
